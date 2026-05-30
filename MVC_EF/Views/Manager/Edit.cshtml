@@ -1,0 +1,39 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+
+
+@model MVC_EF.Models.Manager
+
+<h2>Edit Manager</h2>
+
+<form asp-action="Edit" method="post">
+
+    <input type="hidden" asp-for="Managerid" />
+
+    <div class="mb-3">
+
+        <label asp-for="Mname"></label>
+
+        <input asp-for="Mname"
+               class="form-control" />
+
+        <span asp-validation-for="Mname"
+              class="text-danger"></span>
+
+    </div>
+
+    <button type="submit"
+            class="btn btn-primary">
+        Update
+    </button>
+
+    <a asp-action="Index"
+           class="btn btn-secondary">
+        Cancel
+    </a>
+
+</form>
